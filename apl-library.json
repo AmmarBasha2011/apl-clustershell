@@ -1,0 +1,20 @@
+{
+  "name": "clustershell",
+  "package": "ClusterShell",
+  "version": "1.0.0",
+  "title": "مكتبة clustershell — مكتبة ClusterShell للغة APL للغة APL",
+  "description": "مكتبة ClusterShell للغة APL. كلمات عربية للغة APL تلف حزمة ClusterShell.",
+  "entry": "clustershell_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "ClusterShell"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "clustershell"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-clustershell"
+}

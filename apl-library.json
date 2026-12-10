@@ -3,7 +3,7 @@
  "package": "ClusterShell",
  "version": "1.0.0",
  "title": "مكتبة clustershell للغة APL",
- "description": "مكتبة ClusterShell للغة APL. كلمات عربية للغة APL تلف حزمة ClusterShell.",
+ "description": "إدارة تنفيذ الأوامر على عدة عقد بأسماء عربية: إعدادات clush وقراءة قيمها.",
  "entry": "clustershell_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
